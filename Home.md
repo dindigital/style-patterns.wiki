@@ -36,6 +36,8 @@ Independente de estar ou não no arquivo enviado pelo designer, os projetos deve
 
 Classes que você pode e deve utilizar. [Framework](https://github.com/nncl/Din-Style) em construção.
 
+Obs.: considere 100% da utilização a partir de Novembro de 2015.
+
 ### CSS
 
 #### Padrão de nomenclatura classes
