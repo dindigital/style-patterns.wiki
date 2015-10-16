@@ -32,15 +32,6 @@ Independente de estar ou não no arquivo enviado pelo designer, os projetos deve
   - [ ] Loading
   - [ ] Paginação ou Slider
 
-
-
-### Conteúdo Relacionado
-
-Todo conteúdo relacionado deve ser assíncrono, e por isso deve também possuir um loading. Adicione a classe `dd-load` em seu elemento - de preferência um `<span>`.
-
-=======
-=======
-
 ## Guideline
 
 Classes que você pode e deve utilizar. [Framework](https://github.com/nncl/Din-CSS-Framework) em construção.
