@@ -1,0 +1,1 @@
+Todo conteúdo relacionado deve ser assíncrono, e por isso deve também possuir um loading. Adicione a classe `dd-load` em seu elemento - de preferência um `<span>`.
