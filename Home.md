@@ -6,8 +6,8 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
 
 1. [O que todo projeto deve ter](https://gist.github.com/nncl/a2da2e383d491b8ff02d#o-que-todo-projeto-deve-ter)
   1. [Checklist](https://gist.github.com/nncl/a2da2e383d491b8ff02d#checklist)
-  2. [Formulários](https://gist.github.com/nncl/a2da2e383d491b8ff02d#formulários)
-  3. [Conteúdo relacionado](https://gist.github.com/nncl/a2da2e383d491b8ff02d#conteúdo-relacionado)
+  2. [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
+  3. [Conteúdo relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
 2. [Guideline](https://gist.github.com/nncl/a2da2e383d491b8ff02d#guideline)
   1. [CSS](https://gist.github.com/nncl/a2da2e383d491b8ff02d#css)
     1. [Padrão de nomenclatura classes](https://gist.github.com/nncl/a2da2e383d491b8ff02d#padrão-de-nomenclatura-classes)
