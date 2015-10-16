@@ -1,5 +1,3 @@
-### Formulários
-
 Inserir um [loading](http://preloaders.net/en/search/thin%20fading%20line) para que fique no lugar do botão de submit ao enviar o formulário. No exemplo a seguir, é só adicionar ao seu elemento a classe `.dd-load`, pois esta já está - ou pelo menos deveria estar - configurada com suas propriedades.
 
 ```html
