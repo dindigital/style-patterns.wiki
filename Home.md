@@ -4,7 +4,7 @@ Padrões frontend dos ambientes da Din Digital.
 
 SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnologias já estão padronizadas, por isso não serão abordadas nesse documento.
 
-1. [O que todo projeto deve ter](https://gist.github.com/nncl/a2da2e383d491b8ff02d#o-que-todo-projeto-deve-ter)
+1. [O que todo projeto deve ter]()
   1. [Checklist]()
   2. [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
   3. [Conteúdo relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
