@@ -12,6 +12,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
   1. [CSS]()
     1. [Padrão de nomenclatura classes]()
     2. [Centralizando conteúdo]()
+    3. [Footer fixo no final da página]()
   2. [JS]()
     1. [Botões de compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
   3. [HTML]()
@@ -75,3 +76,5 @@ Agora, se você quer centralizar uma tag cujo `display` por default é `block`, 
 ```
 
 #### Footer fixo no final da página
+
+O rodapé principal deverá sempre ser fixo no fim da página. No Dyn Style, se trabalharmos com as classes `#dd-content` para o conteiner geral e `#main-footer` para o rodapé principal, só teremos de ajustar o `padding-bottom` e `height` das propriedades, respectivamente.
