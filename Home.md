@@ -14,6 +14,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
     1. [Padrão de nomenclatura classes](https://github.com/dindigital/style-patterns/wiki#padr%C3%A3o-de-nomenclatura-classes)
     2. [Centralizando conteúdo](https://github.com/dindigital/style-patterns/wiki#centralizando-conte%C3%BAdo)
     3. [Footer fixo no final da página](https://github.com/dindigital/style-patterns/wiki#footer-fixo-no-final-da-p%C3%A1gina)
+    4. [Escondendo elementos]()
   2. [JS]()
     1. [Botões de compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
   3. [HTML]()
@@ -82,3 +83,13 @@ Agora, se você quer centralizar uma tag cujo `display` por default é `block`, 
 #### Footer fixo no final da página
 
 O rodapé principal deverá sempre ser fixo no fim da página. No Dyn Style, se trabalharmos com as classes `#dd-wrapper` para o conteiner geral e `#dd-main-footer` para o rodapé principal, só teremos de ajustar o `padding-bottom` e `height` das propriedades, respectivamente, onde o `padding-bottom` recebe a altura do rodapé. Obs: essa altura sempre muda no responsivo.
+
+#### Escondendo elementos
+
+Há duas maneiras de esconder/mostrar elementos por meio de css, mas existem suas diferenças, que são:
+
+1. `.dd-hide` - Esconde com `display: none`
+2. `.dd-show` - Mostra com `display: inline-block`
+
+1. `.dd-hidev` - Esconde com `visibility: hidden`
+2. `.dd-showv` - Mostra com `visibility: visible`
