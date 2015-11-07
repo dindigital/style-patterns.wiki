@@ -14,7 +14,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
     1. [Padrão de nomenclatura classes](https://github.com/dindigital/style-patterns/wiki#padr%C3%A3o-de-nomenclatura-classes)
     2. [Centralizando conteúdo](https://github.com/dindigital/style-patterns/wiki#centralizando-conte%C3%BAdo)
     3. [Footer fixo no final da página](https://github.com/dindigital/style-patterns/wiki#footer-fixo-no-final-da-p%C3%A1gina)
-    4. [Escondendo elementos]()
+    4. [Escondendo elementos](https://github.com/dindigital/style-patterns/wiki#escondendo-elementos)
   2. [JS]()
     1. [Botões de compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
   3. [HTML]()
@@ -90,6 +90,8 @@ Há duas maneiras de esconder/mostrar elementos por meio de css, mas existem sua
 
 1. `.dd-hide` - Esconde com `display: none`
 2. `.dd-show` - Mostra com `display: inline-block`
+
+e
 
 1. `.dd-hidev` - Esconde com `visibility: hidden`
 2. `.dd-showv` - Mostra com `visibility: visible`
