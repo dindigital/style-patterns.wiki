@@ -8,7 +8,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
   1. [Checklist]()
   2. [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
   3. [Conteúdo relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
-  4. [Paginação]
+  4. [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
 2. [Guideline]()
   1. [CSS]()
     1. [Padrão de nomenclatura classes]()
