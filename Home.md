@@ -8,6 +8,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
   1. [Checklist]()
   2. [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
   3. [Conteúdo relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
+  4. [Paginação]
 2. [Guideline]()
   1. [CSS]()
     1. [Padrão de nomenclatura classes]()
@@ -32,6 +33,9 @@ Independente de estar ou não no arquivo enviado pelo designer, os projetos deve
 #### Conteúdos Relacionados
   - [ ] Loading
   - [ ] Paginação ou Slider
+
+#### Paginação
+A paginação deve seguir o padrão Laravel e bootstrap. Você pode ver um exemplo [aqui](http://nncl.github.io/Din-Style/#pagination).
 
 ## Guideline
 
