@@ -32,6 +32,7 @@ Exemplo [aqui](http://nncl.github.io/Din-Style/#forms).
 - [ ] Mensagem de sucesso ou página de sucesso
   - A utilização de uma página de sucesso é recomenda para projetos que pretendem criar campanhas usando Google Analytics
 - [ ] Loading que deverá substituir o botão de enviar quando o formulário for enviado
+- [ ] [Google Recaptcha](https://www.google.com/recaptcha/intro/index.html)
 
 #### Conteúdos Relacionados
   - [ ] Loading
