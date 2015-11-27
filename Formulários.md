@@ -12,3 +12,7 @@ Todo formulário deve ter mensagens de erro e sucesso. Você pode adicionar o se
 ```
 
 Para elementos de entrada, como `input`, `textarea` e etc. a classe `.dd-error` já está formatada para adicionar a cor vermelha na borda.
+
+## Recaptcha
+
+Independente se há ou não no layout, devemos **sempre** colocar antes do botão de envio do formulário um [Recaptcha](https://www.google.com/recaptcha/intro/index.html). Ele evita envio de spams e ataques.
