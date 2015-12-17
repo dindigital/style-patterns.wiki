@@ -1,7 +1,7 @@
-Inserir um [loading](http://preloaders.net/en/search/thin%20fading%20line) para que fique no lugar do botão de submit ao enviar o formulário. No exemplo a seguir, é só adicionar ao seu elemento a classe `.dd-load`, pois esta já está - ou pelo menos deveria estar - configurada com suas propriedades.
+Inserir um [loading](http://preloaders.net/en/search/thin%20fading%20line) para que fique no lugar do botão de submit ao enviar o formulário. No exemplo a seguir, é só adicionar ao seu elemento as classes `fa fa-spin` e em seguida escolher qual símbolo de loading no [Font Awesome](https://fortawesome.github.io/Font-Awesome/icons/), pois o projeto já está - ou pelo menos deveria estar - configurado com suas propriedades.
 
 ```html
-  <span class="dd-load"></span>
+  <span class="fa fa-spin"></span>
 ```
 
 Todo formulário deve ter mensagens de erro e sucesso. Você pode adicionar o seguinte HTML:
