@@ -8,6 +8,8 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
   1. [Checklist](https://github.com/dindigital/style-patterns/wiki#checklist)
     1. [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
     2. [Conteúdo relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
+    3. [Paginação]()
+    4. [Página de Erro - 404]()
   2. [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
 2. [Guideline](https://github.com/dindigital/style-patterns/wiki#guideline)
   1. [CSS](https://github.com/dindigital/style-patterns/wiki#css)
@@ -40,6 +42,9 @@ Exemplo [aqui](http://nncl.github.io/Din-Style/#forms).
 
 ### Paginação
 A paginação deve seguir o padrão Laravel e bootstrap. Você pode ver um exemplo [aqui](http://nncl.github.io/Din-Style/#pagination).
+
+### Página de Erro - 404
+Todos os projetos devem possuir exemplo de página de erro. Na base de um projeto Laravel há um exemplo - `404.blade.php` no diretório `./resources/views`.
 
 ## Guideline
 
