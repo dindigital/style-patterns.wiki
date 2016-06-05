@@ -17,6 +17,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
     2. [Centralizando conteúdo](https://github.com/dindigital/style-patterns/wiki#centralizando-conte%C3%BAdo)
     3. [Footer fixo no final da página](https://github.com/dindigital/style-patterns/wiki#footer-fixo-no-final-da-p%C3%A1gina)
     4. [Escondendo elementos](https://github.com/dindigital/style-patterns/wiki#escondendo-elementos)
+    5. [Popup](https://github.com/dindigital/style-patterns/wiki/Popup)
   2. [JS]()
     1. [Botões de compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
   3. [HTML]()
