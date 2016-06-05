@@ -47,6 +47,13 @@ A paginação deve seguir o padrão Laravel e bootstrap. Você pode ver um exemp
 ### Página de Erro - 404
 Todos os projetos devem possuir exemplo de página de erro. Na base de um projeto Laravel há um exemplo - `404.blade.php` no diretório `./resources/views`.
 
+### Telefone
+O `href` de tags `a` de telefones devem possuir a seguinte estrutra:
+
+```html
+<a href="tel:01144444444">(11) 4444-4444</a>
+```
+
 ## Guideline
 
 Classes que você pode e deve utilizar. [Framework](https://github.com/nncl/Din-Style) em construção.
