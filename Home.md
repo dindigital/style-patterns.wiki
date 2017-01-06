@@ -11,7 +11,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
     3. [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
     4. [Página de Erro - 404](https://github.com/dindigital/style-patterns/wiki#p%C3%A1gina-de-erro---404)
     5. [Telefone](https://github.com/dindigital/style-patterns/wiki#telefone)
-    6. [Tratamento de CK]()
+    6. [Tratamento de CK](https://github.com/dindigital/style-patterns/wiki#tratamento-de-ck)
   2. [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
 2. [Guideline](https://github.com/dindigital/style-patterns/wiki#guideline)
   1. [CSS](https://github.com/dindigital/style-patterns/wiki#css)
