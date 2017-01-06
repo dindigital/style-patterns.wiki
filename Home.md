@@ -11,6 +11,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
     3. [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
     4. [Página de Erro - 404](https://github.com/dindigital/style-patterns/wiki#p%C3%A1gina-de-erro---404)
     5. [Telefone](https://github.com/dindigital/style-patterns/wiki#telefone)
+    6. [Tratamento de CK]()
   2. [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
 2. [Guideline](https://github.com/dindigital/style-patterns/wiki#guideline)
   1. [CSS](https://github.com/dindigital/style-patterns/wiki#css)
@@ -54,6 +55,10 @@ O `href` de tags `a` de telefones devem possuir a seguinte estrutra:
 ```html
 <a href="tel:01144444444">(11) 4444-4444</a>
 ```
+
+### Tratamento de CK
+
+Toda área de conteúdo dos sites devem ser tratados com a [seguinte estrutura](https://gist.github.com/nncl/c892d919cd67645b7d95cdbb76129993).
 
 ## Guideline
 
