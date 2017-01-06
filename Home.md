@@ -58,7 +58,7 @@ O `href` de tags `a` de telefones devem possuir a seguinte estrutra:
 
 ### Tratamento de CK
 
-Toda área de conteúdo dos sites devem ser tratados com a [seguinte estrutura](https://gist.github.com/nncl/c892d919cd67645b7d95cdbb76129993).
+Toda área de conteúdo dos sites devem ser tratados com a [seguinte estrutura](https://github.com/dindigital/style-patterns/wiki/Estrutura-de-CK).
 
 ## Guideline
 
