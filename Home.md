@@ -22,6 +22,7 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
     5. [Popup](https://github.com/dindigital/style-patterns/wiki/Popup)
   2. [JS]()
     1. [Botões de compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
+    2. [Banners](https://github.com/dindigital/style-patterns/wiki#banners)
   3. [HTML]()
   
 ## O que todo projeto deve ter
@@ -119,3 +120,11 @@ e
 
 1. `.dd-hidev` - Esconde com `visibility: hidden`
 2. `.dd-showv` - Mostra com `visibility: visible`
+
+### JS
+
+#### Banners
+
+Nos botões de anterior e próximo, devemos tratar o seguinte fluxo:
+
+- Caso o tempo de transição entre os banners seja de 5000ms, se o usuário clicar em algum botão em 4000ms, o tempo é resetado. Com isso não teremos problemas de mudar o banner e ele automaticamente avançar para o próximo
