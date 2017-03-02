@@ -129,4 +129,13 @@ A maioria dos projetos utilizam o [BX Slider](http://bxslider.com). Se você pre
 
 Nos botões de anterior e próximo, devemos tratar o seguinte fluxo:
 
-- Caso o tempo de transição entre os banners seja de 5000ms, se o usuário clicar em algum botão em 4000ms, o tempo é resetado. Com isso não teremos problemas de mudar o banner e ele automaticamente avançar para o próximo
+Caso o tempo de transição entre os banners seja de 5000ms, se o usuário clicar em algum botão em 4000ms, o tempo é resetado. Com isso não teremos problemas de mudar o banner e ele automaticamente avançar para o próximo.
+
+Exemplo de código - BX Slider:
+
+```js
+onSlideAfter: function() {
+  mainSlider.stopAuto();
+  mainSlider.startAuto();
+}
+```
