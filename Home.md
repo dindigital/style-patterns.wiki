@@ -125,6 +125,8 @@ e
 
 #### Banners
 
+A maioria dos projetos utilizam o [BX Slider](http://bxslider.com). Se você precisa criar um slider com breakpoints, indicamos o [Slick](https://github.com/kenwheeler/slick/).
+
 Nos botões de anterior e próximo, devemos tratar o seguinte fluxo:
 
 - Caso o tempo de transição entre os banners seja de 5000ms, se o usuário clicar em algum botão em 4000ms, o tempo é resetado. Com isso não teremos problemas de mudar o banner e ele automaticamente avançar para o próximo
