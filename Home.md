@@ -73,7 +73,7 @@ Obs.: considere 100% da utilização a partir de Novembro de 2015.
 Todos as classes começam com `dd`, então se você pegar um projeto - desde que não seja antigo - e se deparar com algumas classes começando com `dd` e outras não, saiba que a Din passou somente onde há o padrão. Exemplo de sintaxe de classe padronizada:
 
 ```css
-.dd-container {
+.dd-l-container {
   /* ... */
 }
 ```
@@ -81,8 +81,10 @@ Todos as classes começam com `dd`, então se você pegar um projeto - desde que
 Em uma estrutura:
 
 ```html
-<p class="dd-title"><?php echo $name ?></p>
+<p class="dd-m-title"><?php echo $name ?></p>
 ```
+
+**Obs**: utilizamos as metodologias SMACSS e BEM para a escrita CSS.
 
 #### Centralizando conteúdo
 
