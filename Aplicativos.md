@@ -1,1 +1,1 @@
-# Aplicativos
+Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui você encontrará informações para upload de apps nas lojas: o que precisamos que o cliente nos informe e o que precisamos desenvolver.
