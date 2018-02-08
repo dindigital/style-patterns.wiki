@@ -107,7 +107,7 @@ Agora, se você quer centralizar uma tag cujo `display` por default é `block`, 
 
 #### Footer fixo no final da página
 
-O rodapé principal deverá sempre ser fixo no fim da página. No Dyn Style, se trabalharmos com as classes `#dd-wrapper` para o conteiner geral e `#dd-main-footer` para o rodapé principal, só teremos de ajustar o `padding-bottom` e `height` das propriedades, respectivamente, onde o `padding-bottom` recebe a altura do rodapé. Obs: essa altura sempre muda no responsivo.
+O rodapé principal deverá sempre ser fixo no fim da página.
 
 #### Escondendo elementos
 
