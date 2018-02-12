@@ -2,7 +2,7 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 
 - [Plataformas e Versões](https://github.com/dindigital/style-patterns/wiki/Aplicativos#plataformas-e-vers%C3%B5es)
 - [Bundle ID](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
-- [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
+- [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#informa%C3%A7%C3%B5es-para-as-lojas)
 
 ## Plataformas e Versões
 
