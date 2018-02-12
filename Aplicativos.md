@@ -1,5 +1,9 @@
 Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui você encontrará informações para upload de apps nas lojas: o que precisamos que o cliente nos informe e o que precisamos desenvolver.
 
+- [Plataformas e Versões](https://github.com/dindigital/style-patterns/wiki/Aplicativos#plataformas-e-vers%C3%B5es)
+- [Bundle ID](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
+- [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
+
 ## Plataformas e Versões
 
 ## Bundle ID
