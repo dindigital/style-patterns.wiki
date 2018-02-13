@@ -6,6 +6,7 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 * [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#informa%C3%A7%C3%B5es-para-as-lojas)
 * [Para Desenvolvimento](https://github.com/dindigital/style-patterns/wiki/Aplicativos#para-desenvolvimento) 
   * [Ícone e Splashscreen](https://github.com/dindigital/style-patterns/wiki/Aplicativos#%C3%8Dcone-e-splashscreen)
+  * [i18n](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#internacionaliza%C3%A7%C3%A3o)
 * [Publicando o App](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#publicando-o-app)
   * [Antes de Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#antes-de-publicar-um-app)
   * [Após Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#ap%C3%B3s-publicar-um-app)
@@ -90,9 +91,13 @@ Se o app for integrado com algum serviço, precisaremos do acesso de desenvolved
 
 ### Ícone e Splashscreen
 
-Precisamos do [ícone](http://code.ionicframework.com/resources/icon.psd) e do [splashscreen](http://code.ionicframework.com/resources/splash.psd) [de acordo com a doc oficial do Ionic](https://ionicframework.com/docs/cli/cordova/resources/). 
+Precisamos do [ícone](http://code.ionicframework.com/resources/icon.psd) e do [splashscreen](http://code.ionicframework.com/resources/splash.psd) [de acordo com a doc oficial do Ionic](https://ionicframework.com/docs/cli/cordova/resources/).
 
 Obs: De prefência os arquivos `.pds` vetorizados.
+
+### Internacionalização
+
+É necessário verificar antes do desenvolvimento se o app terá suporte à internacionalização. Se possuir, podemos desenvolvê-lo já com suporte a partir da 1º versão.
 
 ## Publicando o App
 
@@ -106,6 +111,7 @@ Infos antes e depois de realizar o upload do app na loja.
 - [ ] Verificar se **todas** as informações necessárias para executar o aplicativo em desenvolvimento estão no `readme.md`
 - [ ] Adicionar testers em beta
 - [ ] **TESTAR O APP EM BETA** antes de publicar em produção
+- [ ] Definir padrão de mensagens de atualizações
 
 ### Após Publicar um App
 
