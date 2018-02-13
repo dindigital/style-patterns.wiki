@@ -25,10 +25,12 @@ Para subirmos o app nas lojas, precisamos de algumas informações:
 - Breve descrição
 - Descrição completa
 - Ícone 512x512
+- Ícone 1024x1024
 - Gráfico de recursos 1024x500
-- Screenshots Android
+- Screenshots Android, gráfico de recursos e [mais](https://support.google.com/googleplay/android-developer/answer/1078870)
 - Screenshots Apple de acordo com a [guideline oficial](http://help.apple.com/itunes-connect/developer/#/dev910472ff2)
 - Categoria
+- Subcategoria
 - Site
 - E-mail de contato
 - URL política de privacidade
