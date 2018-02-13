@@ -18,3 +18,18 @@ br.com.dindigital.nome // App bundle ID
 ```
 
 ## Informações para as Lojas
+
+Para subirmos o app nas lojas, precisamos de algumas informações:
+
+- Nome do aplicativo
+- Breve descrição
+- Descrição completa
+- Ícone 512x512
+- Gráfico de recursos 1024x500
+- Screenshots Android
+- Screenshots Apple de acordo com a guideline http://help.apple.com/itunes-connect/developer/#/dev910472ff2
+- Categoria
+- Site
+- E-mail de contato
+- URL política de privacidade
+- URL do site do APP
