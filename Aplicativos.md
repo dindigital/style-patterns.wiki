@@ -3,8 +3,8 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 * [Plataformas e Versões](https://github.com/dindigital/style-patterns/wiki/Aplicativos#plataformas-e-vers%C3%B5es)
 * [Bundle ID](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
 * [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#informa%C3%A7%C3%B5es-para-as-lojas)
-* [Para Desenvolvimento](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#para-desenvolvimento) 
-  * [Ícone e Splashscreen](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#%C3%8Dcone-e-splashscreen)
+* [Para Desenvolvimento](https://github.com/dindigital/style-patterns/wiki/Aplicativos#para-desenvolvimento) 
+  * [Ícone e Splashscreen](https://github.com/dindigital/style-patterns/wiki/Aplicativos#%C3%8Dcone-e-splashscreen)
 
 ## Plataformas e Versões
 
