@@ -5,6 +5,9 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 * [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#informa%C3%A7%C3%B5es-para-as-lojas)
 * [Para Desenvolvimento](https://github.com/dindigital/style-patterns/wiki/Aplicativos#para-desenvolvimento) 
   * [Ícone e Splashscreen](https://github.com/dindigital/style-patterns/wiki/Aplicativos#%C3%8Dcone-e-splashscreen)
+* [Publicando o App](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#publicando-o-app)
+  * [Antes de Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#antes-de-publicar-um-app)
+  * [Após Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#ap%C3%B3s-publicar-um-app)
 
 ## Plataformas e Versões
 
@@ -47,3 +50,20 @@ Se o app for integrado com algum serviço, precisaremos do acesso de desenvolved
 Precisamos do [ícone](http://code.ionicframework.com/resources/icon.psd) e do [splashscreen](http://code.ionicframework.com/resources/splash.psd) [de acordo com a doc oficial do Ionic](https://ionicframework.com/docs/cli/cordova/resources/). 
 
 Obs: De prefência os arquivos `.pds` vetorizados.
+
+## Publicando o App
+
+Infos antes e depois de realizar o upload do app na loja.
+
+### Antes de Publicar um App
+
+- [ ] Verificar se os _capabilities_ do app estão selecionados
+- [ ] Verificar versão do aplicativo
+- [ ] Verificar demais informações do arquivo de configuração
+- [ ] Verificar se **todas** as informações necessárias para executar o aplicativo em desenvolvimento estão no `readme.md`
+- [ ] Adicionar testers em beta
+- [ ] **TESTAR O APP EM BETA** antes de publicar em produção
+
+### Após Publicar um App
+
+- [ ] Verificar na loja se o aplicativo possui todas as informações obrigatórias preenchidas
