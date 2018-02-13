@@ -11,6 +11,14 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 
 ## Plataformas e Versões
 
+Antes do projeto começar, temos que definir em quais plataformas o app será desenvolvido. Após essa definição, é necessário deixar claro - **inclusive em contrato** - a partir de qual versão o app terá suporte.
+
+É válido salientar que isso depende de um estudo de público, como é feito geralmente com sites vs navegadores.
+
+Óbviamente o time de desenvolvimento **precisa** ajudar o cliente a tomar essa decisão e também informá-lo dessa questão e o que podemos fazer/indicar por ele.
+
+É obrigação do time se atender às novidades de desenvolvimento de aplicativos.
+
 ## Bundle ID
 
 É de extrema importância que o cliente já tenha o domínio oficial do site de seu app. Um **Bundle ID** é a identificação do aplicativo na loja, ou seja, caso já exista um aplicativo com um domínio especificado, na hora de realizar o upload pra loja é retornado um erro.
