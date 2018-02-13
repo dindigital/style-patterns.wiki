@@ -1,6 +1,7 @@
 Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui você encontrará informações para upload de apps nas lojas: o que precisamos que o cliente nos informe e o que precisamos desenvolver.
 
 * [Plataformas e Versões](https://github.com/dindigital/style-patterns/wiki/Aplicativos#plataformas-e-vers%C3%B5es)
+* [Versão de Suporte de Apps por Release](https://github.com/dindigital/style-patterns/wiki/Aplicativos#vers%C3%A3o-de-suporte-de-aplicativo-por-release)
 * [Bundle ID](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
 * [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#informa%C3%A7%C3%B5es-para-as-lojas)
 * [Para Desenvolvimento](https://github.com/dindigital/style-patterns/wiki/Aplicativos#para-desenvolvimento) 
@@ -13,11 +14,45 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 
 Antes do projeto começar, temos que definir em quais plataformas o app será desenvolvido. Após essa definição, é necessário deixar claro - **inclusive em contrato** - a partir de qual versão o app terá suporte.
 
-É válido salientar que isso depende de um estudo de público, como é feito geralmente com sites vs navegadores.
+É válido salientar que isso depende de um estudo de público, como é feito geralmente com sites vs navegadores. Mais infos na sessão [Market Share](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#market-share).
 
 Óbviamente o time de desenvolvimento **precisa** ajudar o cliente a tomar essa decisão e também informá-lo dessa questão e o que podemos fazer/indicar por ele.
 
 É obrigação do time se atender às novidades de desenvolvimento de aplicativos.
+
+## Versão de Suporte de Aplicativo por Release
+
+A ideia desse ponto é ajudar a definir a partir de qual versão dos sistemas operacionais dos
+dispositivos móveis daremos suporte por release de um aplicativo. Ou seja, como não podemos
+garantir suporte para todas as versões do Android e iOS de um app, devemos definir uma versão
+mínima.
+
+Existem duas maneiras de definir suporte para um aplicativo: para ele como um todo ou por
+releases, e geralmente trabalhamos com as duas.
+
+A primeira garantimos que o app funcionará em todas as versões de um sistema operacional a
+partir de uma mínima. Ex.: o app X funcionará em todas as versões do Android a partir da 4.4
+KitKat e em todas as versões do iOS a partir do iOS 10.
+
+A segunda o suporte é definido por release. Ex.: na primeira release do app X, daremos suporte a
+partir da versão 5/5.1 Lollipop do Android e 9.3 do iOS. Na segunda release, daremos suporte a
+partir da versão 6 Marshmellow do Android e 10 do iOS. Ou seja, no exemplo a cada release
+aumentamos uma versão mínima do sistema operacional. Isso é utilizado pela Apple. Eles dão suporte à 3 versões atrás a partir da atual.
+
+### Market Share
+Para nos ajudar a definir o suporte, são necessários dois tipos de estudo: o market share dos
+sistemas, global e nacional; e os sistemas dos usuários do mercado do cliente.
+
+#### Android
+
+O Market Share global do Android nós podemos verificar no seguinte link https://
+developer.android.com/about/dashboards/index.html#Platform.
+
+#### iOS
+
+O Market Share global do iOS nós podemos verificar nos seguintes links:
+https://david-smith.org/iosversionstats/
+https://developer.apple.com/support/app-store/
 
 ## Bundle ID
 
