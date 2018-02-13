@@ -1,8 +1,10 @@
 Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui você encontrará informações para upload de apps nas lojas: o que precisamos que o cliente nos informe e o que precisamos desenvolver.
 
-- [Plataformas e Versões](https://github.com/dindigital/style-patterns/wiki/Aplicativos#plataformas-e-vers%C3%B5es)
-- [Bundle ID](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
-- [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#informa%C3%A7%C3%B5es-para-as-lojas)
+* [Plataformas e Versões](https://github.com/dindigital/style-patterns/wiki/Aplicativos#plataformas-e-vers%C3%B5es)
+* [Bundle ID](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
+* [Informações para as Lojas](https://github.com/dindigital/style-patterns/wiki/Aplicativos#informa%C3%A7%C3%B5es-para-as-lojas)
+* [Para Desenvolvimento](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#para-desenvolvimento) 
+  * [Ícone e Splashscreen](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#%C3%8Dcone-e-splashscreen)
 
 ## Plataformas e Versões
 
@@ -35,3 +37,13 @@ Para subirmos o app nas lojas, precisamos de algumas informações:
 - E-mail de contato
 - URL política de privacidade
 - URL do site do APP
+
+## Para Desenvolvimento
+
+Se o app for integrado com algum serviço, precisaremos do acesso de desenvolvedor. Ex: Google Project, One Signal, Facebook, etc.
+
+### Ícone e Splashscreen
+
+Precisamos do ícone e do splashscreen [de acordo com a doc oficial do Ionic](). 
+
+Obs: De prefência os arquivos `.pds` vetorizados.
