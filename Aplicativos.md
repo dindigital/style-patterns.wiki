@@ -114,6 +114,7 @@ Infos antes e depois de realizar o upload do app na loja.
 
 - [ ] Verificar se os _capabilities_ do app estão selecionados
 - [ ] Verificar versão do aplicativo
+- [ ] Verificar palavras chave
 - [ ] Verificar demais informações do arquivo de configuração
 - [ ] Verificar se **todas** as informações necessárias para executar o aplicativo em desenvolvimento estão no `readme.md`
 - [ ] Adicionar testers em beta
