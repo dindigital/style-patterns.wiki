@@ -1,5 +1,6 @@
 Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui você encontrará informações para upload de apps nas lojas: o que precisamos que o cliente nos informe e o que precisamos desenvolver.
 
+* [Desenvolvimento & Informações do Projeto](https://github.com/dindigital/style-patterns/wiki/Aplicativos#desenvolvimento--informa%C3%A7%C3%B5es-do-projeto)
 * [Plataformas e Versões](https://github.com/dindigital/style-patterns/wiki/Aplicativos#plataformas-e-vers%C3%B5es)
 * [Versão de Suporte de Apps por Release](https://github.com/dindigital/style-patterns/wiki/Aplicativos#vers%C3%A3o-de-suporte-de-aplicativo-por-release)
 * [Bundle ID](https://github.com/dindigital/style-patterns/wiki/Aplicativos#bundle-id)
@@ -10,6 +11,12 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 * [Publicando o App](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#publicando-o-app)
   * [Antes de Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#antes-de-publicar-um-app)
   * [Após Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#ap%C3%B3s-publicar-um-app)
+
+## Desenvolvimento & Informações do Projeto
+
+Obtenha informações do projeto no arquivo `readme.md` da raíz do repositório.
+
+É responsabilidade do time de desenvolvimento criar e atualizar conforme demanda.
 
 ## Plataformas e Versões
 
