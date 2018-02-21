@@ -18,6 +18,20 @@ Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https:
 
 Hoje utilizamos **[SMACSS](https://smacss.com/)** e **[BEM](http://getbem.com/introduction/)** para a escrita de CSS.
 
+### Padrões de Nomenclatura
+
+Geralmente nos deparamos com inclusões de códigos externos e, visando isso, padronizamos nomes de classes e IDs da seguinte forma:
+
+```css
+.dd-m-card {}
+```
+
+Onde _dd_ de Din Digital, _m_ significando Módulo, em SMACSS.
+
+### Aninhamento
+
+Podemos e é indicado pelo [Sass](https://sass-lang.com/) não passar de 4 aninhamentos, mas conseguimos até 3, certo?!
+
 Os pontos acima também servem para desenvolvimento de Apps com Ionic.
 
 ## JS
