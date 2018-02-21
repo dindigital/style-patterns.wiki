@@ -6,7 +6,7 @@ Nessa Wiki você encontrará informações sobre como se portar junto ao time _f
 
 ## CSS
 
-Isso também serve para desenvolvimento de Apps com Ionic.
+Utilizamos o Sass na extensão `.scss` para escrita de CSS.
 
 ### Pré-processadores, Task runners e Mais
 
@@ -18,11 +18,23 @@ Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https:
 
 Hoje utilizamos **[SMACSS](https://smacss.com/)** e **[BEM](http://getbem.com/introduction/)** para a escrita de CSS.
 
+Os pontos acima também serve para desenvolvimento de Apps com Ionic.
+
 ## JS
 
-**@TODO**
+Trabalhamos com funções [auto invocadas](https://sarfraznawaz.wordpress.com/2012/01/26/javascript-self-invoking-functions/), ex:
 
-Isso também serve para desenvolvimento de Apps com Ionic.
+```javascript
+
+(function(){
+ // some code…
+})();
+
+```
+
+Também visamos o aproveitamento de módulos da aplicação, ou seja, quanto mais modularizado, melhor.
+
+Os pontos acima também serve para desenvolvimento de Apps com Ionic.
 
 ### Metodologias
 
