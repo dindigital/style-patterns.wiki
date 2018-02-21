@@ -18,7 +18,7 @@ Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https:
 
 Hoje utilizamos **[SMACSS](https://smacss.com/)** e **[BEM](http://getbem.com/introduction/)** para a escrita de CSS.
 
-Os pontos acima também serve para desenvolvimento de Apps com Ionic.
+Os pontos acima também servem para desenvolvimento de Apps com Ionic.
 
 ## JS
 
@@ -34,8 +34,6 @@ Trabalhamos com funções [auto invocadas](https://sarfraznawaz.wordpress.com/20
 
 Também visamos o aproveitamento de módulos da aplicação, ou seja, quanto mais modularizado, melhor.
 
-Os pontos acima também serve para desenvolvimento de Apps com Ionic.
-
 ### Metodologias
 
 [Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/) para aplicações Node.
@@ -43,3 +41,5 @@ Os pontos acima também serve para desenvolvimento de Apps com Ionic.
 ### Angular/AngularJS
 
 Indicamos impreterivelmente o padrão do [John Papa](https://github.com/johnpapa/angular-styleguide) para desenvolvimento JS com o framework.
+
+Os pontos acima também servem para desenvolvimento de Apps com Ionic.
