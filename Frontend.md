@@ -1,0 +1,33 @@
+Olá.
+
+Nessa Wiki você encontrará informações sobre como se portar junto ao time _frontend_ da Din Digital, desde como escrever seu CSS e JS até quais padrões indicamos para escrita.
+
+**Lembrando que TODA sugestão é bem vinda.**
+
+## CSS
+
+Isso também serve para desenvolvimento de Apps com Ionic.
+
+### Pré-processadores, Task runners e Mais
+
+Utilizamos o [gulp](https://gulpjs.com/) quando o projeto é do zero - independente da tecnologia. Também trabalhamos com [webpack](https://webpack.js.org/) quando o projeto é Laravel, pois o framework já nos traz essa opção por default.
+
+Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https://gruntjs.com/)~~.
+
+### Metodologias
+
+Hoje utilizamos **[SMACSS](https://smacss.com/)** e **[BEM](http://getbem.com/introduction/)** para a escrita de CSS.
+
+## JS
+
+**@TODO**
+
+Isso também serve para desenvolvimento de Apps com Ionic.
+
+### Metodologias
+
+[Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/) para aplicações Node.
+
+### Angular/AngularJS
+
+Indicamos impreterivelmente o padrão do [John Papa](https://github.com/johnpapa/angular-styleguide) para desenvolvimento JS com o framework.
