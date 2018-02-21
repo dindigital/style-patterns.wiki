@@ -26,7 +26,7 @@ Geralmente nos deparamos com inclusões de códigos externos e, visando isso, pa
 .dd-m-card {}
 ```
 
-Onde _dd_ de Din Digital, _m_ significando Módulo, em SMACSS.
+Onde _dd_ faz referência à Din Digital, _m_ significando Módulo, em SMACSS e _card_ é o seu módulo em si.
 
 ### Aninhamento
 
