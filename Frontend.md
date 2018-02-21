@@ -46,7 +46,20 @@ Trabalhamos com funções [auto invocadas](https://sarfraznawaz.wordpress.com/20
 
 ```
 
+Também declaramos variáveis públicas e privadas, visando o reaproveitamento de módulos entre página do navegador. Ex:
+
+```javascript
+var $private = {};
+var $public = {};
+```
+
+Temos um arquivo [exemplo](https://gist.github.com/nncl/73530059c8a2b7b17748) que você pode startar.
+
 Também visamos o aproveitamento de módulos da aplicação, ou seja, quanto mais modularizado, melhor.
+
+### ES (x)
+
+Você pode se sentir livre para utilizar ES6/7, desde use um transpiler/compiler, como o [Babel](https://babeljs.io/).
 
 ### Metodologias
 
