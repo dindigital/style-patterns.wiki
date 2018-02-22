@@ -59,8 +59,9 @@ developer.android.com/about/dashboards/index.html#Platform.
 #### iOS
 
 O Market Share global do iOS nós podemos verificar nos seguintes links:
-https://david-smith.org/iosversionstats/
-https://developer.apple.com/support/app-store/
+
+- https://david-smith.org/iosversionstats/
+- https://developer.apple.com/support/app-store/
 
 ## Bundle ID
 
