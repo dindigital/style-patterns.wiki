@@ -16,8 +16,6 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
 2. [Guideline](https://github.com/dindigital/style-patterns/wiki#guideline)
   1. [CSS](https://github.com/dindigital/style-patterns/wiki#css)
     1. [Padrão de nomenclatura classes](https://github.com/dindigital/style-patterns/wiki#padr%C3%A3o-de-nomenclatura-classes)
-    2. [Centralizando conteúdo](https://github.com/dindigital/style-patterns/wiki#centralizando-conte%C3%BAdo)
-    4. [Escondendo elementos](https://github.com/dindigital/style-patterns/wiki#escondendo-elementos)
     5. [Popup](https://github.com/dindigital/style-patterns/wiki/Popup)
   2. [JS]()
     1. [Botões de compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
