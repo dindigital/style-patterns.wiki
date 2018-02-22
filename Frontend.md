@@ -71,6 +71,29 @@ Indicamos impreterivelmente o padrão do [John Papa](https://github.com/johnpapa
 
 Os pontos acima também servem para desenvolvimento de Apps com Ionic.
 
+## Concatenação e Minificação de Assets
+
+Em geral, podemos **concatenar** e **minificar** os assets de uma aplicação em:
+
+2 arquivos - para libs externas:
+
+- `vendor.js`
+- `vendor.css`
+
+1 arquivo - para toda a aplicação, visando reaproveitamento de código/módulos:
+
+- `app.js`
+- `app.css`
+
+E 1 arquivo para a página atual, e.x.:
+
+- `contact.js`
+- `contact.css`
+
+Reforçamos que existem ocasiões onde não vale a pena fazer essa separação. Pense no seguinte cenário: na página de **contato** utilizamos uma **lib externa** para envio de formulário, e essa lib é usada somente nessa página. Nesse caso, podemos verificar o tamanho dessa lib e, se for pequena **como o projeto**, não vemos problemas em deixa-la em `vendor.js/css`, entretanto se a lib for grande e o projeto também, recomendamos fortemente a inclusão do arquivo em `contact.js/css`.
+
+Contamos com o seu bom senso antes de botar a mão na massa.
+
 ## O que todo projeto deve ter
 
 A seguir, definimos alguns pontos que todo projeto deve ter quando falamos sobre desenvolvimento frontend.
