@@ -46,7 +46,7 @@ Trabalhamos com funções [auto invocadas](https://sarfraznawaz.wordpress.com/20
 
 ```
 
-Também declaramos variáveis públicas e privadas, visando o reaproveitamento de módulos entre página do navegador. Ex:
+Também declaramos variáveis públicas e privadas, visando o reaproveitamento de módulos entre páginas do site. Ex:
 
 ```javascript
 var $private = {};
