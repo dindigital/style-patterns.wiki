@@ -70,3 +70,13 @@ Você pode se sentir livre para utilizar ES6/7, desde use um transpiler/compiler
 Indicamos impreterivelmente o padrão do [John Papa](https://github.com/johnpapa/angular-styleguide) para desenvolvimento JS com o framework.
 
 Os pontos acima também servem para desenvolvimento de Apps com Ionic.
+
+## O que todo projeto deve ter
+
+A seguir, definimos alguns pontos que todo projeto deve ter quando falamos sobre desenvolvimento frontend.
+
+- [O Que Todo Projeto Deve Ter](https://github.com/dindigital/style-patterns/wiki#o-que-todo-projeto-deve-ter)
+- [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
+- [Conteúdo Relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
+- [Botões de Compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
+- [Popups](https://github.com/dindigital/style-patterns/wiki/Popup)
