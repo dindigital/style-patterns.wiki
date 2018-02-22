@@ -17,7 +17,6 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
   1. [CSS](https://github.com/dindigital/style-patterns/wiki#css)
     1. [Padrão de nomenclatura classes](https://github.com/dindigital/style-patterns/wiki#padr%C3%A3o-de-nomenclatura-classes)
     2. [Centralizando conteúdo](https://github.com/dindigital/style-patterns/wiki#centralizando-conte%C3%BAdo)
-    3. [Footer fixo no final da página](https://github.com/dindigital/style-patterns/wiki#footer-fixo-no-final-da-p%C3%A1gina)
     4. [Escondendo elementos](https://github.com/dindigital/style-patterns/wiki#escondendo-elementos)
     5. [Popup](https://github.com/dindigital/style-patterns/wiki/Popup)
   2. [JS]()
@@ -67,10 +66,6 @@ Toda área de conteúdo dos sites devem ser tratados com a [seguinte estrutura](
 
 ## Guideline
 
-Classes que você pode e deve utilizar. [Framework](https://github.com/nncl/Din-Style) em construção.
-
-Obs.: considere 100% da utilização a partir de Novembro de 2015.
-
 ### CSS
 
 #### Padrão de nomenclatura classes
@@ -91,41 +86,9 @@ Em uma estrutura:
 
 **Obs**: utilizamos as metodologias SMACSS e BEM para a escrita CSS.
 
-#### Centralizando conteúdo
-
-Para centralizar um texto - `p`, `span` - ou todo o conteúdo dentro de uma `div`, por exemplo, adicione a classe `.dd-tcenter`. Exemplo:
-
-```html
-<p class="dd-tcenter"></p>
-
-<div class="dd-tcenter">
-  <p>Peladin</p>
-</div>
-```
-
-Agora, se você quer centralizar uma tag cujo `display` por default é `block`, você pode usar a classe `dd-fcenter`. Exemplo:
-
-```html
-<img itemprop="image" src="http://lorempixel.com/100/100/sports/" class="dd-fcenter" />
-```
-
 #### Footer fixo no final da página
 
 O rodapé principal deverá sempre ser fixo no fim da página.
-
-#### Escondendo elementos
-
-Há duas maneiras de esconder/mostrar elementos por meio de css, mas existem suas diferenças, que são:
-
-1. `.dd-hide` - Esconde com `display: none`
-2. `.dd-show` - Mostra com `display: inline-block`
-
-e
-
-1. `.dd-hidev` - Esconde com `visibility: hidden`
-2. `.dd-showv` - Mostra com `visibility: visible`
-
-### JS
 
 #### Banners
 
