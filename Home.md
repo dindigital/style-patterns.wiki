@@ -24,8 +24,6 @@ SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnolo
   
 ## O que todo projeto deve ter
 
-Independente de estar ou não no arquivo enviado pelo designer, os projetos devem ter:
-
 ### README
 
 **TODO** projeto, sem exceção, deve conter um arquivo `readme.md` especificando informações de instalação de projeto, acesso ao servidor - quando necessário - e outras informações relevantes para setar o ambiente tanto localmente quanto online.
