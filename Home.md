@@ -1,26 +1,8 @@
-# Din Style and Patterns
+# Padrões de Desenvolvimento
 
-Padrões frontend dos ambientes da Din Digital.
+Padrões para desenvolvimento dos ambientes da Din Digital.
 
-SASS, Grunt/Gulp, HTML5, Microdata, WAI ARIA, Laravel Framework e outras tecnologias já estão padronizadas, por isso não serão abordadas nesse documento.
-
-1. [O que todo projeto deve ter]()
-  1. [Checklist](https://github.com/dindigital/style-patterns/wiki#checklist)
-    1. [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
-    2. [Conteúdo relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
-    3. [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
-    4. [Página de Erro - 404](https://github.com/dindigital/style-patterns/wiki#p%C3%A1gina-de-erro---404)
-    5. [Telefone](https://github.com/dindigital/style-patterns/wiki#telefone)
-    6. [Tratamento de CK](https://github.com/dindigital/style-patterns/wiki#tratamento-de-ck)
-  2. [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
-2. [Guideline](https://github.com/dindigital/style-patterns/wiki#guideline)
-  1. [CSS](https://github.com/dindigital/style-patterns/wiki#css)
-    1. [Padrão de nomenclatura classes](https://github.com/dindigital/style-patterns/wiki#padr%C3%A3o-de-nomenclatura-classes)
-    5. [Popup](https://github.com/dindigital/style-patterns/wiki/Popup)
-  2. [JS]()
-    1. [Botões de compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
-    2. [Banners](https://github.com/dindigital/style-patterns/wiki#banners)
-  3. [HTML]()
+Verifique todas as páginas Wiki do repositório para infos mais detalhadas.
   
 ## O que todo projeto deve ter
 
@@ -85,26 +67,3 @@ Em uma estrutura:
 #### Footer fixo no final da página
 
 O rodapé principal deverá sempre ser fixo no fim da página.
-
-#### Banners
-
-A maioria dos projetos utilizam o [BX Slider](http://bxslider.com). Se você precisa criar um slider com breakpoints, indicamos o [Slick](https://github.com/kenwheeler/slick/).
-
-Nos botões de anterior e próximo, devemos tratar o seguinte fluxo:
-
-Caso o tempo de transição entre os banners seja de 5000ms, se o usuário clicar em algum botão em 4000ms, o tempo é resetado. Com isso não teremos problemas de mudar o banner e ele automaticamente avançar para o próximo.
-
-Exemplo de código - BX Slider:
-
-```js
-onSlideAfter: function() {
-  mainSlider.stopAuto();
-  mainSlider.startAuto();
-}
-```
-
-## SEO / PageSpeed
-
-Todo projeto deve ser desenvolvido visando uma boa nota no pagespeed. Muitos clientes levam isso em consideração. Recomendamos fortemente que seja sempre feita uma verificação quando um update for realizado e, em casos que o projeto estiver sendo desenvolvido do zero, que o time verifique constantemente a nota. 
-
-É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo, ~~já dizia o grande filósofo Píton~~.
