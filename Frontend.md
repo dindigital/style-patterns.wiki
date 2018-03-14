@@ -100,7 +100,7 @@ Contamos com o seu bom senso antes de botar a mão na massa.
 
 Todo projeto deve ser desenvolvido visando uma boa nota no pagespeed. Muitos clientes levam isso em consideração. Recomendamos fortemente que seja sempre feita uma verificação quando um update for realizado e, em casos que o projeto estiver sendo desenvolvido do zero, que o time verifique constantemente a nota.
 
-É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo, já dizia o grande filósofo Píton.
+É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo, ~~já dizia o grande filósofo Píton~~.
 
 ## O que todo projeto deve ter
 
