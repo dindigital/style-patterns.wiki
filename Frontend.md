@@ -94,6 +94,10 @@ Reforçamos que existem ocasiões onde não vale a pena fazer essa separação. 
 
 Contamos com o seu bom senso antes de botar a mão na massa.
 
+## Pagespeed
+
+Todo projeto é avaliado no [PageSpeed](https://developers.google.com/speed/pagespeed/insights/?hl=pt-BR), seja pelo cliente ou pelo time de desenvolvimento. Ao contrário da maioria, devemos realizar testes no PageSpeed em cada implementação do projeto, visando ficar mais fácil a melhoria de módulos, do contrário teríamos que ajustar o projeto como um todo.
+
 ## O que todo projeto deve ter
 
 A seguir, definimos alguns pontos que todo projeto deve ter quando falamos sobre desenvolvimento frontend.
