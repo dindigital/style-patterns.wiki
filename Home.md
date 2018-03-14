@@ -2,7 +2,7 @@
 
 Padrões para desenvolvimento dos ambientes da Din Digital.
 
-Verifique todas as páginas Wiki do repositório para infos mais detalhadas.
+**Verifique todas as páginas Wiki do repositório para infos mais detalhadas**.
   
 ## O que todo projeto deve ter
 
