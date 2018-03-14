@@ -2,6 +2,8 @@ Olá.
 
 Nessa Wiki você encontrará informações sobre como se portar junto ao time _frontend_ da Din Digital, desde como escrever seu CSS e JS até quais padrões indicamos para escrita.
 
+A maioria do conteúdo dessa wiki não é o **como** você vai fazer - tecnicamente - mas o que deve ser feito/levado em consideração no desenvolvimento.
+
 **Lembrando que TODA sugestão é bem vinda.**
 
 ## CSS
