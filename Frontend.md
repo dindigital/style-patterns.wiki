@@ -98,9 +98,9 @@ Contamos com o seu bom senso antes de botar a mão na massa.
 
 ## Pagespeed
 
-Todo projeto é avaliado no [PageSpeed](https://developers.google.com/speed/pagespeed/insights/?hl=pt-BR), seja pelo cliente ou pelo time de desenvolvimento. Ao contrário da maioria, devemos realizar testes no PageSpeed em cada implementação do projeto, visando ficar mais fácil a melhoria de módulos, do contrário teríamos que ajustar o projeto como um todo.
+Todo projeto deve ser desenvolvido visando uma boa nota no pagespeed. Muitos clientes levam isso em consideração. Recomendamos fortemente que seja sempre feita uma verificação quando um update for realizado e, em casos que o projeto estiver sendo desenvolvido do zero, que o time verifique constantemente a nota.
 
-Técnicas de SEO devem ser consideradas, e não somente o que é válido para o Pagespeed.
+É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo, já dizia o grande filósofo Píton.
 
 ## O que todo projeto deve ter
 
