@@ -12,7 +12,7 @@ Utilizamos o Sass na extensão `.scss` para escrita de CSS.
 
 ### Pré-processadores, Task runners e Mais
 
-Utilizamos o [gulp](https://gulpjs.com/) quando o projeto é do zero - independente da tecnologia. Também trabalhamos com [webpack](https://webpack.js.org/) quando o projeto é Laravel, pois o framework já nos traz essa opção por default.
+Utilizamos o [gulp](https://gulpjs.com/) quando o projeto é do zero - independente da tecnologia - ou o Sass puro. Também trabalhamos com [webpack](https://webpack.js.org/) quando o projeto é Laravel, pois o framework já nos traz essa opção por default.
 
 Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https://gruntjs.com/)~~.
 
