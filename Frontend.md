@@ -102,13 +102,6 @@ Todo projeto deve ser desenvolvido visando uma boa nota no pagespeed. Muitos cli
 
 É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo, ~~já dizia o grande filósofo Píton~~.
 
-## O que todo projeto deve ter
+## Mais
 
-A seguir, definimos alguns pontos que todo projeto deve ter quando falamos sobre desenvolvimento frontend.
-
-- [O Que Todo Projeto Deve Ter](https://github.com/dindigital/style-patterns/wiki#o-que-todo-projeto-deve-ter)
-- [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
-- [Conteúdo Relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
-- [Botões de Compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
-- [Popups](https://github.com/dindigital/style-patterns/wiki/Popup)
-- [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
+[Aqui](https://github.com/dindigital/style-patterns/wiki#padr%C3%B5es-de-desenvolvimento) você encontra dicas de como seguir no desenvolvimento de módulos e como testar a parte de front de um site.
