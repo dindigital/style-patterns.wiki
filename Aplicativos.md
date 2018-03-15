@@ -113,7 +113,7 @@ Infos antes e depois de realizar o upload do app na loja.
 
 ### Antes de Publicar um App
 
-- [ ] Verificar se os _capabilities_ do app estão selecionados
+- [ ] Verificar se os _capabilities_ do app no xcode estão selecionados, ex: Push Notifications
 - [ ] Verificar versão do aplicativo
 - [ ] Verificar palavras chave
 - [ ] Verificar demais informações do arquivo de configuração
@@ -121,6 +121,9 @@ Infos antes e depois de realizar o upload do app na loja.
 - [ ] Adicionar testers em beta
 - [ ] **TESTAR O APP EM BETA** antes de publicar em produção
 - [ ] Definir padrão de mensagens de atualizações
+- [ ] Checar `TODOs` do projeto
+
+**OBS: PARA UPLOAD IOS, UTILIZE SEMPRE O ARQUIVO `.xcworkspace`**
 
 ### Após Publicar um App
 
