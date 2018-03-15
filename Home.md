@@ -10,6 +10,12 @@ Padrões para desenvolvimento dos ambientes da Din Digital.
 
 **TODO** projeto, sem exceção, deve conter um arquivo `readme.md` especificando informações de instalação de projeto, acesso ao servidor - quando necessário - e outras informações relevantes para setar o ambiente tanto localmente quanto online.
 
+Exemplo de especificações:
+
+- Versão da linguagem/framework. Ex: Node v9.*, PHP Laravel v.5.*
+- Instalação de DPs
+- Instalação de banco de dados
+
 ### Checklist:
 
 #### Formulários
