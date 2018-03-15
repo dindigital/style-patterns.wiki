@@ -45,7 +45,7 @@ KitKat e em todas as versões do iOS a partir do iOS 10.
 A segunda o suporte é definido por release. Ex.: na primeira release do app X, daremos suporte a
 partir da versão 5/5.1 Lollipop do Android e 9.3 do iOS. Na segunda release, daremos suporte a
 partir da versão 6 Marshmellow do Android e 10 do iOS. Ou seja, no exemplo a cada release
-aumentamos uma versão mínima do sistema operacional. Isso é utilizado pela Apple. Eles dão suporte à 3 versões atrás a partir da atual.
+aumentamos uma versão mínima do sistema operacional. Isso é utilizado pela Apple. Eles dão suporte à 3 versões atrás a partir da atual, ~~na teoria~~.
 
 ### Market Share
 Para nos ajudar a definir o suporte, são necessários dois tipos de estudo: o market share dos
