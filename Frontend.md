@@ -111,3 +111,4 @@ A seguir, definimos alguns pontos que todo projeto deve ter quando falamos sobre
 - [Conteúdo Relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
 - [Botões de Compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
 - [Popups](https://github.com/dindigital/style-patterns/wiki/Popup)
+- [Paginação](https://github.com/dindigital/style-patterns/wiki#pagina%C3%A7%C3%A3o)
