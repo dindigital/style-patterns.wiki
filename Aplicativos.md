@@ -53,8 +53,7 @@ sistemas, global e nacional; e os sistemas dos usuários do mercado do cliente.
 
 #### Android
 
-O Market Share global do Android nós podemos verificar no seguinte [link](https://
-developer.android.com/about/dashboards/index.html#Platform).
+O Market Share global do Android nós podemos verificar [aqui](https://developer.android.com/about/dashboards/index.html#Platform).
 
 #### iOS
 
