@@ -61,13 +61,15 @@ Também visamos o aproveitamento de módulos da aplicação, ou seja, quanto mai
 
 ### ES (x)
 
-Você pode se sentir livre para utilizar ES6/7, desde use um transpiler/compiler, como o [Babel](https://babeljs.io/).
+Você pode se sentir livre para utilizar ES6/7, desde que use um transpiler/compiler, como o [Babel](https://babeljs.io/).
 
 ### Metodologias
 
-[Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/) para aplicações Node.
+[Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/) para aplicações Node.JS.
 
-### Angular/AngularJS
+Como sempre, estamos abertos a novas ideias.
+
+### AngularJS/Angular
 
 Indicamos impreterivelmente o padrão do [John Papa](https://github.com/johnpapa/angular-styleguide) para desenvolvimento JS com o framework.
 
@@ -94,13 +96,13 @@ E 1 arquivo para a página atual, e.x.:
 
 Reforçamos que existem ocasiões onde não vale a pena fazer essa separação. Pense no seguinte cenário: na página de **contato** utilizamos uma **lib externa** para envio de formulário, e essa lib é usada somente nessa página. Nesse caso, podemos verificar o tamanho dessa lib e, se for pequena **como o projeto**, não vemos problemas em deixa-la em `vendor.js/css`, entretanto se a lib for grande e o projeto também, recomendamos fortemente a inclusão do arquivo em `contact.js/css`.
 
-Contamos com o seu bom senso antes de botar a mão na massa.
+Contamos com o seu bom senso antes de botar a mão na massa, por isso, converse com a equipe em caso de dúvidas, sugestões, etc.
 
 ## Pagespeed
 
 Todo projeto deve ser desenvolvido visando uma boa nota no pagespeed. Muitos clientes levam isso em consideração. Recomendamos fortemente que seja sempre feita uma verificação quando um update for realizado e, em casos que o projeto estiver sendo desenvolvido do zero, que o time verifique constantemente a nota.
 
-É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo, ~~já dizia o grande filósofo Píton~~.
+É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo.
 
 ## Mais
 
