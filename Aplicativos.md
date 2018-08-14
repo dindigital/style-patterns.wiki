@@ -100,9 +100,9 @@ Se o app for integrado com algum serviço, precisaremos do acesso de desenvolved
 
 Precisamos do [ícone](http://code.ionicframework.com/resources/icon.psd) e do [splashscreen](http://code.ionicframework.com/resources/splash.psd) [de acordo com a doc oficial do Ionic](https://ionicframework.com/docs/cli/cordova/resources/).
 
-Obs: De prefência os arquivos `.pds` vetorizados.
+Obs: De prefência os arquivos `.pds` ou `.sketch` vetorizados.
 
-### Internacionalização
+### I18n
 
 É necessário verificar antes do desenvolvimento se o app terá suporte à internacionalização. Se possuir, podemos desenvolvê-lo já com suporte a partir da 1º versão.
 
