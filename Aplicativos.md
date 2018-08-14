@@ -117,7 +117,7 @@ Infos antes e depois de realizar o upload do app na loja.
 - [ ] Verificar palavras chave
 - [ ] Verificar demais informações do arquivo de configuração
 - [ ] Verificar se **todas** as informações necessárias para executar o aplicativo em desenvolvimento estão no `readme.md`
-- [ ] Adicionar testers em beta
+- [ ] Adicionar testers em alfa e beta
 - [ ] **TESTAR O APP EM BETA** antes de publicar em produção
 - [ ] Definir padrão de mensagens de atualizações
 - [ ] Checar `TODOs` do projeto
