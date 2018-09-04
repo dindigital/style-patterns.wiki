@@ -115,6 +115,8 @@ Ao implementar notificações, precisamos responder as seguintes perguntas:
 - O que o app vai fazer quando receber uma notificação quando estiver fechado?
 - E quando estiver aberto?
 
+E também precisamos ter certeza de que as respostas dadas anteriormente funcionarão **quando o aplicativo estiver fechado**.
+
 ## Publicando o App
 
 Infos antes e depois de realizar o upload do app na loja.
