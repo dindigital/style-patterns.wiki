@@ -8,6 +8,7 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 * [Para Desenvolvimento](https://github.com/dindigital/style-patterns/wiki/Aplicativos#para-desenvolvimento) 
   * [Ícone e Splashscreen](https://github.com/dindigital/style-patterns/wiki/Aplicativos#%C3%8Dcone-e-splashscreen)
   * [i18n](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#internacionaliza%C3%A7%C3%A3o)
+* [Notificações](#notificacoes)
 * [Publicando o App](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#publicando-o-app)
   * [Antes de Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#antes-de-publicar-um-app)
   * [Após Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#ap%C3%B3s-publicar-um-app)
@@ -105,6 +106,14 @@ Obs: De prefência os arquivos `.pds` ou `.sketch` vetorizados.
 ### I18n
 
 É necessário verificar antes do desenvolvimento se o app terá suporte à internacionalização. Se possuir, podemos desenvolvê-lo já com suporte a partir da 1º versão.
+
+## Notificações
+
+Ao implementar notificações, precisamos responder as seguintes perguntas:
+
+- O que o app vai fazer quando receber uma notificação?
+- O que o app vai fazer quando receber uma notificação quando estiver fechado?
+- E quando estiver aberto?
 
 ## Publicando o App
 
