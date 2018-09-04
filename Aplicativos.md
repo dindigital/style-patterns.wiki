@@ -8,7 +8,7 @@ Tudo - ou a maioria - do que precisamos saber para desenvolver um app. Aqui voc�
 * [Para Desenvolvimento](https://github.com/dindigital/style-patterns/wiki/Aplicativos#para-desenvolvimento) 
   * [Ícone e Splashscreen](https://github.com/dindigital/style-patterns/wiki/Aplicativos#%C3%8Dcone-e-splashscreen)
   * [i18n](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#internacionaliza%C3%A7%C3%A3o)
-* [Notificações](#notificacoes)
+* [Notificações](#notificações)
 * [Publicando o App](https://github.com/dindigital/style-patterns/wiki/Aplicativos/_edit#publicando-o-app)
   * [Antes de Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#antes-de-publicar-um-app)
   * [Após Publicar um App](https://github.com/dindigital/style-patterns/wiki/Aplicativos#ap%C3%B3s-publicar-um-app)
