@@ -104,7 +104,7 @@ Precisamos do [ícone](http://code.ionicframework.com/resources/icon.psd) e do [
 - Ícone: 1024x1024
 - Splash: 2732x2732
 
-Obs: De prefência os arquivos `.pds` ou `.sketch` vetorizados.
+Obs: De preferência os arquivos `.pds` ou `.sketch` vetorizados.
 
 ### I18n
 
