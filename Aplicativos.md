@@ -101,8 +101,8 @@ Se o app for integrado com algum serviço, precisaremos do acesso de desenvolved
 
 Precisamos do [ícone](http://code.ionicframework.com/resources/icon.psd) e do [splashscreen](http://code.ionicframework.com/resources/splash.psd) [de acordo com a doc oficial do Ionic](https://ionicframework.com/docs/cli/cordova/resources/) nos tamanhos:
 
-Ícone: 1024x1024
-Splash: 2732x2732
+- Ícone: 1024x1024
+- Splash: 2732x2732
 
 Obs: De prefência os arquivos `.pds` ou `.sketch` vetorizados.
 
