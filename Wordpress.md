@@ -14,7 +14,7 @@ Boa parte dos projetos Din Digital são feitos com WordPress e algumas boas prá
 
 ### Instalação do projeto
 
-A instalação dos projetos WordPress, quando estão [no novo padrão](https://github.com/dindigital/wordpress-docker-template), seguem-se da seguinte maneira:
+A instalação dos projetos WordPress, quando estão [no novo padrão*](https://github.com/dindigital/wordpress-docker-template), seguem-se da seguinte maneira:
 
 #### 1. Clone o repositório do docker do projeto com `--recurse-submodules`:
 
@@ -34,11 +34,13 @@ docker compose up
 git checkout dev
 ``` 
 
-ou, se não existir:
+ou, se a branch dev não existir:
 
 ```sh
 git checkout -b dev
-``` 
+```
+
+*Observação: se o repositório Docker não estiver nesse padrão, por favor atualizar para o novo padrão.
 
 ### Primeiros passos
 
