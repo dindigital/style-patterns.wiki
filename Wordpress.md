@@ -7,6 +7,7 @@ Boa parte dos projetos Din Digital são feitos com WordPress e algumas boas prá
 - [Versões](#Versões)
   - [Node](#Node)
 - [Montagem](#Montagem)
+  - [Organização de pastas](#Organização-de-pastas)
   - [Bibliotecas](#Bibliotecas)
     - [Normalize.css](#Normalize.css)
 - [Integração](#Integração)
@@ -97,6 +98,28 @@ A organização padrão de um projeto WordPress da Din Digital é a seguinte:
 ```
 
 O tema base utilizado pela Din é o Starter WP: https://github.com/dindigital/starter-wp
+
+#### Criação de novas páginas
+
+Para a criação de novas páginas na montagem é importante já criarmos no painel juntamente com o template da página em específico. Com o arquivo `template-NOMEDAPAGINA.php` conseguimos montar todo o conteúdo daquela página. Esse arquivo, para funcionar, precisa ter o seguinte formato:
+
+```php
+<?php
+/** Template Name: Homepage */
+get_header();
+?>
+
+AQUI SEU HTML
+
+<?php get_footer(); ?>
+```
+
+O comentário `/** Template Name: Homepage */` especifica para o WordPress qual o nome daquele modelo, esse comentário é necessário estar em portguês para que o cliente final possa identificar da melhor forma qual aquela página.
+
+Selecionamos esse template no painel criando uma nova página e selecionando o modelo, como no print abaixo:
+
+![image](https://user-images.githubusercontent.com/3299130/139677864-f889b475-0d9a-4480-95ff-c1fd333aff88.png)
+
 
 #### Bibliotecas
 
