@@ -8,6 +8,7 @@ Boa parte dos projetos Din Digital são feitos com WordPress e algumas boas prá
   - [Node](#Node)
 - [Montagem](#Montagem)
   - [Organização de pastas](#Organização-de-pastas)
+  - [Criação de novas páginas](#Criação-de-novas-páginas)
   - [Bibliotecas](#Bibliotecas)
     - [Normalize.css](#Normalize.css)
 - [Integração](#Integração)
