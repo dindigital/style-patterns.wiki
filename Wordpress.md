@@ -5,6 +5,7 @@ Boa parte dos projetos Din Digital são feitos com WordPress e algumas boas prá
 - [Instalação do projeto](#Instalação-do-projeto)
 - [Primeiros passos](#Primeiros-passos)
 - [Versões](#Versões)
+  - [Node](#Node)
 - [Montagem](#Montagem)
   - [Bibliotecas](#Bibliotecas)
     - [Normalize.css](#Normalize.css)
@@ -45,6 +46,20 @@ git checkout -b dev
 ### Primeiros passos
 
 ### Versões
+
+#### Node
+
+É importante lembrarmos de anotar no arquivo `package.json` a versão do Node utilizada na criação do projeto, para que a instalação no futuro seja feita sem erros de pacotes. Anotamos da seguinte forma:
+
+```json
+{
+  "engines": {
+    "node": "VERSÃO"
+  },
+}
+```
+
+Para encontrar a versão do Node rode no terminal `node -v`. Lembrar também de sempre utilizar o [Node Version Manager](https://github.com/nvm-sh/nvm) para realizar a troca de versões de uma forma fácil.
 
 ### Montagem
 
