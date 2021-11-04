@@ -1,5 +1,3 @@
-# Templates
-
 Aqui você encontrará exemplos de templates de Pull Requests & Issues.
 Uma referência é o projeto da [Alelo](https://github.com/valesaudesempre/alelo/tree/master/.github).
 
