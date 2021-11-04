@@ -13,6 +13,12 @@ Boa parte dos projetos Din Digital são feitos com WordPress e algumas boas prá
     - [Normalize.css](#Normalize.css)
 - [Integração](#Integração)
   - [Plugins](#Plugins)
+    - [Advanced Custom Fields](#Advanced-Custom-Fields)
+    - [Yoast SEO](#Yoast-SEO)
+    - [WP Fastest Cache](#WP-Fastest-Cache)
+    - [Wordfence](#Wordfence)
+    - [EWWW Image Optimizer](#EWWW-Image-Optimizer)
+    - [All In One WP Migration](All-In-One-WP-Migration)
 - [Links úteis](#Links-úteis)
 
 ### Instalação do projeto
@@ -143,6 +149,18 @@ E importamos no nosso arquivo `main.scss`, para que seja visto em todas as pági
 ### Integração
 
 #### Plugins
+
+##### Advanced Custom Fields
+
+##### Yoast SEO
+
+##### WP Fastest Cache
+
+##### Wordfence
+
+##### EWWW Image Optimizer
+
+##### All In One WP Migration
 
 ### Links úteis
 
