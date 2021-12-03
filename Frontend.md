@@ -69,7 +69,7 @@ Você pode se sentir livre para utilizar ES6/7, desde que use um transpiler/comp
 
 Como sempre, estamos abertos a novas ideias.
 
-### AngularJS/Angular
+### Angular
 
 Indicamos impreterivelmente o padrão do [John Papa](https://github.com/johnpapa/angular-styleguide) para desenvolvimento JS com o framework.
 
@@ -103,6 +103,10 @@ Contamos com o seu bom senso antes de botar a mão na massa, por isso, converse 
 Todo projeto deve ser desenvolvido visando uma boa nota no pagespeed. Muitos clientes levam isso em consideração. Recomendamos fortemente que seja sempre feita uma verificação quando um update for realizado e, em casos que o projeto estiver sendo desenvolvido do zero, que o time verifique constantemente a nota.
 
 É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo.
+
+## Sliders
+
+Indicamos o [Swiper](https://swiperjs.com/) para criação de sliders, carrosséis e outros.
 
 ## Mais
 
