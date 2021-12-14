@@ -80,7 +80,6 @@ Qualquer outra informação sobre o problema.
 - Em seguida, cole o conteúdo a seguir:
 
 ```
-
 ---
 name: Feature request
 about: Sugira uma ideia para esse projeto
