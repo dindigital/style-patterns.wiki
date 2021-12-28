@@ -7,21 +7,21 @@ Uma referência é o projeto da [Alelo](https://github.com/valesaudesempre/alelo
 - Em seguida, cole o conteúdo a seguir:
 
 ```
-**Purpose**:
+### ✔ Propósito:
 
 _O que existe de novo nessa PR? O que ela resolve?_
 
-**Task**:
+### 🔸 Tarefa:
 
-_Link de uma task no Asana/Referência de onde surgiu a necessidadeda PR_
+_Podemos copiar o link das tarefa no Asana. Copie o link da tarefa em questão e cole aqui_
 
-**Issue**:
+### 🔻 Issue:
 
 _Issue(s) - se existirem - referentes ao PR_
 
-**Plus**:
+### 🔹 Plus:
 
-_Qualquer informação que você ache que seria legal informar_
+_Qualquer informação que você ache que seria legal informar. Ex: print do layout, observações, etc..._
 ```
 
 ## Issues
