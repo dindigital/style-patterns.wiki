@@ -25,10 +25,12 @@ Hoje utilizamos **[SMACSS](https://smacss.com/)** e **[BEM](http://getbem.com/in
 Geralmente nos deparamos com inclusões de códigos externos e, visando isso, padronizamos nomes de classes e IDs da seguinte forma:
 
 ```css
-.dd-m-card {}
+.m-card {}
 ```
 
-Onde _dd_ faz referência à Din Digital, _m_ significando Módulo, em SMACSS e _card_ é o seu módulo em si.
+Caso encontre o prefixo _dd_, ele faz referência à Din Digital, _m_ significando Módulo, em SMACSS e _card_ é o seu módulo em si, e é encontrado em projetos antigos.
+
+Mais informações sobre escrita CSS você pode encontrar [aqui](https://gist.github.com/kvnol/0f3ce5c032dc7974a62e757055ffc969).
 
 ### Aninhamento
 
