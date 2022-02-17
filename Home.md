@@ -2,7 +2,19 @@
 
 Padrões para desenvolvimento dos ambientes da Din Digital.
 
-**Verifique todas as páginas Wiki do repositório para infos mais detalhadas**.
+## Sumário
+
+- [Aplicativos](https://github.com/dindigital/style-patterns/wiki/Aplicativos)
+- [Botões de Compartilhamento](https://github.com/dindigital/style-patterns/wiki/Bot%C3%B5es-de-Compartilhamento)
+- [Conteúdo Relacionado](https://github.com/dindigital/style-patterns/wiki/Conte%C3%BAdo-Relacionado)
+- [Email Marketing](https://github.com/dindigital/style-patterns/wiki/Email-Marketing)
+- [Estrutura de CK](https://github.com/dindigital/style-patterns/wiki/Estrutura-de-CK)
+- [Formulários](https://github.com/dindigital/style-patterns/wiki/Formul%C3%A1rios)
+- [Frontend](https://github.com/dindigital/style-patterns/wiki/Frontend)
+- [Laravel](https://github.com/dindigital/style-patterns/wiki/Laravel)
+- [Popup](https://github.com/dindigital/style-patterns/wiki/Popup)
+- [Templates](https://github.com/dindigital/style-patterns/wiki/Templates)
+- [Wordpress](https://github.com/dindigital/style-patterns/wiki/Wordpress)
   
 ## O que todo projeto deve ter
 
