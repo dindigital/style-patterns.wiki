@@ -6,6 +6,42 @@ A maioria do conteúdo dessa wiki não é o **como** você vai fazer - tecnicame
 
 **Lembrando que TODA sugestão é bem vinda.**
 
+## HTML
+
+### Metodologias
+
+Hoje utilizamos **[SMACSS](https://smacss.com/)** e **[BEM](http://getbem.com/introduction/)** para a escrita de CSS.
+
+### Prefixos
+
+Geralmente nos deparamos com inclusões de códigos externos e, visando isso, padronizamos nomes de classes e IDs da seguinte forma:
+
+```scss
+.l-header {}
+.m-card {}
+```
+
+Caso encontre o prefixo _dd_, ele faz referência à Din Digital, _m_ significando Módulo, em SMACSS e _card_ é o seu módulo em si, e é encontrado em projetos antigos.
+
+### Blocos
+
+Tentar sempre utilizar o bloco com apenas um única palavra, mas se passar separar palavras por hífen.
+
+### Elementos
+
+Da forma padrão do BEM, utilizamos o elemento separado do bloco com dois underlines:
+
+```html
+<a class="l-header__logo" href="/"></a>
+```
+
+### Modificadores
+
+Reduzimos a escrita e repetição de texto original do BEM e os modificadores são escritos apenas com os dois hífens:
+
+```html
+<button class="dd-m-button --filled --primary">
+```
 ## CSS
 
 Utilizamos o Sass na extensão `.scss` para escrita de CSS.
@@ -16,27 +52,15 @@ Utilizamos o [gulp](https://gulpjs.com/) quando o projeto é do zero - independe
 
 Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https://gruntjs.com/)~~.
 
-### Metodologias
-
-Hoje utilizamos **[SMACSS](https://smacss.com/)** e **[BEM](http://getbem.com/introduction/)** para a escrita de CSS.
-
-### Padrões de Nomenclatura
-
-Geralmente nos deparamos com inclusões de códigos externos e, visando isso, padronizamos nomes de classes e IDs da seguinte forma:
-
-```css
-.m-card {}
-```
-
-Caso encontre o prefixo _dd_, ele faz referência à Din Digital, _m_ significando Módulo, em SMACSS e _card_ é o seu módulo em si, e é encontrado em projetos antigos.
-
-Mais informações sobre escrita CSS você pode encontrar [aqui](https://gist.github.com/kvnol/0f3ce5c032dc7974a62e757055ffc969).
-
 ### Aninhamento
 
 Podemos e é indicado pelo [Sass](https://sass-lang.com/) não passar de 4 aninhamentos, mas conseguimos até 3, certo?!
 
 Os pontos acima também servem para desenvolvimento de Apps com Ionic.
+
+### Utilitários
+
+[Ainda em discussão]
 
 ## JS
 
