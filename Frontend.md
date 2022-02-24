@@ -12,6 +12,8 @@ A maioria do conteúdo dessa wiki não é o **como** você vai fazer - tecnicame
 
 Hoje utilizamos **[SMACSS](https://smacss.com/)** e **[BEM](http://getbem.com/introduction/)** para a escrita de CSS.
 
+Para mais informações, consulte a [discussão](https://gist.github.com/kvnol/0f3ce5c032dc7974a62e757055ffc969) da equipe sobre o alinhamento de escrita.
+
 ### Prefixos
 
 Geralmente nos deparamos com inclusões de códigos externos e, visando isso, padronizamos nomes de classes e IDs da seguinte forma:
