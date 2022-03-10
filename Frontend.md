@@ -54,22 +54,6 @@ Muitas vezes utilizar margens fixas em módulos/seções podem causar problemas,
 <div class="dd-m-spacer" style="background-color: tomato;--mobile: 37px;--tablet: 48px;--tabletpro: 108px;--laptop: 120px;--desktop: 20px;--desktophd: 70px;"></div>
 ```
 
-## CSS
-
-Utilizamos o Sass na extensão `.scss` para escrita de CSS.
-
-### Pré-processadores, Task runners e Mais
-
-Utilizamos o [gulp](https://gulpjs.com/) quando o projeto é do zero - independente da tecnologia - ou o Sass puro. Também trabalhamos com [webpack](https://webpack.js.org/) quando o projeto é Laravel, pois o framework já nos traz essa opção por default.
-
-Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https://gruntjs.com/)~~.
-
-### Aninhamento
-
-Podemos e é indicado pelo [Sass](https://sass-lang.com/) não passar de 4 aninhamentos, mas conseguimos até 3, certo?!
-
-Os pontos acima também servem para desenvolvimento de Apps com Ionic.
-
 ```css
 .dd-m-spacer {
   width: 100%;
@@ -111,6 +95,22 @@ Os pontos acima também servem para desenvolvimento de Apps com Ionic.
 ```
 
 Utilizado principalmente nos projetos da Giungla, o [Carrefour Property possui o spacer em todo o site](https://carrefourproperty-dev.cloud.carrefour.com.br/).
+
+## CSS
+
+Utilizamos o Sass na extensão `.scss` para escrita de CSS.
+
+### Pré-processadores, Task runners e Mais
+
+Utilizamos o [gulp](https://gulpjs.com/) quando o projeto é do zero - independente da tecnologia - ou o Sass puro. Também trabalhamos com [webpack](https://webpack.js.org/) quando o projeto é Laravel, pois o framework já nos traz essa opção por default.
+
+Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https://gruntjs.com/)~~.
+
+### Aninhamento
+
+Podemos e é indicado pelo [Sass](https://sass-lang.com/) não passar de 4 aninhamentos, mas conseguimos até 3, certo?!
+
+Os pontos acima também servem para desenvolvimento de Apps com Ionic.
 
 ## JS
 
