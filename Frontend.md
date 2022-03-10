@@ -44,6 +44,16 @@ Reduzimos a escrita e repetição de texto original do BEM e os modificadores s�
 ```html
 <button class="dd-m-button --filled --primary">
 ```
+### Utilitários
+
+#### Spacers
+
+Muitas vezes utilizar margens fixas em módulos/seções podem causar problemas, principalmente se os espaçamentos não estiverem padronizados. Por isso recomenda-se utilizar um `spacer`, por exemplo:
+
+```html
+<div class="dd-m-spacer" style="background-color: tomato;--mobile: 37px;--tablet: 48px;--tabletpro: 108px;--laptop: 120px;--desktop: 20px;--desktophd: 70px;"></div>
+```
+
 ## CSS
 
 Utilizamos o Sass na extensão `.scss` para escrita de CSS.
@@ -59,16 +69,6 @@ Em projetos antigos da Din Digital você poderá se deparar com ~~[grunt](https:
 Podemos e é indicado pelo [Sass](https://sass-lang.com/) não passar de 4 aninhamentos, mas conseguimos até 3, certo?!
 
 Os pontos acima também servem para desenvolvimento de Apps com Ionic.
-
-### Utilitários
-
-#### Spacers
-
-Muitas vezes utilizar margens fixas em módulos/seções podem causar problemas, principalmente se os espaçamentos não estiverem padronizados. Por isso recomenda-se utilizar um `spacer`, por exemplo:
-
-```html
-<div class="dd-m-spacer" style="background-color: tomato;--mobile: 37px;--tablet: 48px;--tabletpro: 108px;--laptop: 120px;--desktop: 20px;--desktophd: 70px;"></div>
-```
 
 ```css
 .dd-m-spacer {
