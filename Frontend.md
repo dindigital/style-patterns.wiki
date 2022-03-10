@@ -48,51 +48,7 @@ Reduzimos a escrita e repetição de texto original do BEM e os modificadores s�
 
 #### Spacers
 
-Muitas vezes utilizar margens fixas em módulos/seções podem causar problemas, principalmente se os espaçamentos não estiverem padronizados. Por isso recomenda-se utilizar um `spacer`, por exemplo:
-
-```html
-<div class="dd-m-spacer" style="background-color: tomato;--mobile: 37px;--tablet: 48px;--tabletpro: 108px;--laptop: 120px;--desktop: 20px;--desktophd: 70px;"></div>
-```
-
-```css
-.dd-m-spacer {
-  width: 100%;
-  height: var(--mobile);
-  -webkit-transition: .2s height ease;
-  -o-transition: .2s height ease;
-  transition: .2s height ease
-}
-
-@media (min-width: 768px) {
-  .dd-m-spacer {
-    height:var(--tablet)
-  }
-}
-
-@media (min-width: 1024px) {
-  .dd-m-spacer {
-    height:var(--tabletpro)
-  }
-}
-
-@media (min-width: 1280px) {
-  .dd-m-spacer {
-    height:var(--laptop)
-  }
-}
-
-@media (min-width: 1440px) {
-  .dd-m-spacer {
-    height:var(--desktop)
-  }
-}
-
-@media (min-width: 1920px) {
-  .dd-m-spacer {
-    height:var(--desktophd)
-  }
-}
-```
+Muitas vezes utilizar margens fixas em módulos/seções podem causar problemas, principalmente se os espaçamentos não estiverem padronizados. Por isso recomenda-se utilizar um `spacer`. [Exemplo no Codepen](https://codepen.io/kvnol/pen/MWONGQm).
 
 Utilizado principalmente nos projetos da Giungla, o [Carrefour Property possui o spacer em todo o site](https://carrefourproperty-dev.cloud.carrefour.com.br/).
 
