@@ -113,7 +113,11 @@ Indicamos o [Swiper](https://swiperjs.com/) para criação de sliders, carrossé
 
 ## Acessibilidade
 
-O governo possui um [documento completo e extenso sobre normas para as leis de acessibilidade](http://emag.governoeletronico.gov.br/).
+Na [discussão na talk de fronts](https://app.asana.com/0/1200333871087173/1200783516936692) discutimos sobre sobre o [documento completo e extenso sobre normas para as leis de acessibilidade](http://emag.governoeletronico.gov.br/) que governo criou.
+
+### Checklist
+
+
 
 ### Axe DevTools
 
