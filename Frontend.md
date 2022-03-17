@@ -113,6 +113,8 @@ Indicamos o [Swiper](https://swiperjs.com/) para criação de sliders, carrossé
 
 ## Acessibilidade
 
+O governo possui um [documento completo e extenso sobre normas para as leis de acessibilidade](http://emag.governoeletronico.gov.br/).
+
 ### Axe DevTools
 
 A [Axe DevTools é uma extensão Chrome](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) para validar pontos de acessibilidade.
