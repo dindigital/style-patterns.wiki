@@ -107,6 +107,16 @@ Indicamos impreterivelmente o padrão do [John Papa](https://github.com/johnpapa
 
 Os pontos acima também servem para desenvolvimento de Apps com Ionic.
 
+### Sliders
+
+Indicamos o [Swiper](https://swiperjs.com/) para criação de sliders, carrosséis e outros.
+
+## Acessibilidade
+
+### Axe DevTools
+
+A [Axe DevTools é uma extensão Chrome](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) para validar pontos de acessibilidade.
+
 ## Concatenação e Minificação de Assets
 
 Em geral, podemos **concatenar** e **minificar** os assets de uma aplicação em:
@@ -135,10 +145,6 @@ Contamos com o seu bom senso antes de botar a mão na massa, por isso, converse 
 Todo projeto deve ser desenvolvido visando uma boa nota no pagespeed. Muitos clientes levam isso em consideração. Recomendamos fortemente que seja sempre feita uma verificação quando um update for realizado e, em casos que o projeto estiver sendo desenvolvido do zero, que o time verifique constantemente a nota.
 
 É muito mais fácil verificar o pagespeed em pequenas partes do que como um todo.
-
-## Sliders
-
-Indicamos o [Swiper](https://swiperjs.com/) para criação de sliders, carrosséis e outros.
 
 ## Mais
 
