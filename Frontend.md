@@ -117,7 +117,7 @@ Na [discussão na talk de fronts](https://app.asana.com/0/1200333871087173/12007
 
 ### Checklist
 
-
+Importante também utilizar o [Checklist da The A11Y Project](https://www.a11yproject.com/checklist/) enquanto desenvolvemos alguma aplicação.
 
 ### Axe DevTools
 
