@@ -121,7 +121,7 @@ Importante também utilizar o [Checklist da The A11Y Project](https://www.a11ypr
 
 ### Axe DevTools
 
-A [Axe DevTools é uma extensão Chrome](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) para validar pontos de acessibilidade.
+A [Axe DevTools é uma extensão Chrome](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd) para validar pontos de acessibilidade. Além desse, a [W3 recomenda diversos outros validadores](https://www.w3.org/WAI/ER/tools/).
 
 ## Concatenação e Minificação de Assets
 
